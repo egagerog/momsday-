@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0px;
+}
+
+body {
+    margin: 0px;
+}
+
+h1,
+h2,
+h3 {
+    margin: 0px;
+}
+
+.wrapper {
+    background-image: url(images/bubuzayny.png), url(images/trvka.jpg);
+    background-size: cover, cover;
+    background-position: center center, center center;
+    background-repeat: no-repeat, no-repeat;
+
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.congratulation {
+    background: rgba(45, 20, 8, 0.8);
+
+    border-radius: 70px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    animation: cardApear 1.5s ease-out, textAppear 3.5s both;
+}
+
+@keyframes cardApear {
+    0% {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.title {
+    color: rgb(96, 241, 67);
+    margin-bottom: 15px;
+    font-family: 'Gabriola', cursive;
+    font-size: 45px;
+}
+
+.text {
+    color: rgb(96, 241, 67);
+    font-family: 'Gabriola', cursive;
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    font-size: 26px;
+    line-height: 1.4;
+}
+
+@keyframes textAppear {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
